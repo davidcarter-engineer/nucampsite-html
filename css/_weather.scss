@@ -1,0 +1,28 @@
+#weather {
+  display: flex;
+  align-items: center;
+  color: #fff;
+
+  #weather-icon {
+    font-size: 1rem;
+    margin-right: 8px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  #weather-temp,
+  #weather-description {
+    margin-right: 10px;
+    line-height: 1;
+  }
+
+  #weather-description {
+    text-transform: capitalize;
+    white-space: nowrap;
+  }
+}
+
+
+#weather:hover {
+  opacity: 0.9;
+}
